@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>HANI Shopping | سوق السودان بين يديك</title>
+<style>
+:root{--gold:#d9a441;--bg:#101010;--panel:#1b1b1b;--muted:#aaa;--line:#333;--green:#25d366}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f5;font-family:Tahoma,Arial,sans-serif}
+header{background:linear-gradient(120deg,#050505,#211805 65%,#9b6b1c);border-bottom:3px solid var(--gold);padding:20px 0}
+.wrap{max-width:1150px;margin:auto;padding:0 16px}.top,.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{font-size:27px;font-weight:bold}.brand span,.gold{color:var(--gold)}.tag{color:#e8c97a;font-size:12px;margin-top:5px}
+nav,.filters{display:flex;gap:8px;flex-wrap:wrap}.hero{padding:25px 0 10px}.hero h1{font-size:clamp(25px,4vw,38px);margin:0 0 8px}.hero p{color:#ddd;line-height:1.9;max-width:850px}
+.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:bold;cursor:pointer;background:#292929;color:var(--gold)}.primary{background:var(--gold);color:#111}.white{background:#fff;color:#111}.green{background:var(--green);color:#fff}.danger{background:#642828;color:#fff}
+.search{display:flex;gap:8px;margin-top:18px;background:#202020;padding:7px;border:1px solid var(--line);border-radius:13px}.search input{flex:1;min-width:0;background:transparent;border:0;color:white;padding:10px;outline:0}
+main{padding-top:18px;padding-bottom:28px}.panel{background:var(--panel);border:1px solid #303030;border-radius:16px;padding:18px;margin:18px 0}.panel h2{color:var(--gold);margin-top:0}
+.chip{white-space:nowrap;background:#222;color:#eee;border:1px solid #444;border-radius:22px;padding:9px 14px;cursor:pointer}.chip.active{background:var(--gold);color:#111;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.card{background:#1b1b1b;border:1px solid #333;border-radius:15px;overflow:hidden}.photo{height:185px;background:#29200d;display:grid;place-items:center;color:var(--gold);font-size:42px}.photo img{width:100%;height:100%;object-fit:cover}.body{padding:13px}.body h3{margin:0 0 6px}.price{color:var(--gold);font-size:19px;font-weight:bold;margin:8px 0}.meta{color:var(--muted);font-size:12px;line-height:1.8}.wa{display:block;text-decoration:none;text-align:center;background:var(--green);color:white;padding:11px;border-radius:9px;font-weight:bold;margin-top:10px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field label{color:#e8c97a;font-size:13px}.field input,.field select,.field textarea{width:100%;background:#101010;border:1px solid #444;color:#fff;border-radius:9px;padding:12px}.field textarea{min-height:85px;resize:vertical}.full{grid-column:1/-1}
+.status{color:var(--muted);font-size:12px;padding:8px 0}.hidden{display:none!important}.modalback{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}.modalback.show{display:flex}.modal{background:#1b1b1b;border:1px solid var(--gold);border-radius:16px;padding:20px;width:min(500px,100%);max-height:90vh;overflow:auto}.modal h2{color:var(--gold)}footer{text-align:center;background:#050505;color:var(--gold);padding:22px;border-top:1px solid #333}
+@media(max-width:600px){.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.search{flex-wrap:wrap}.search button{width:100%}}
+
+/* HANI Shopping visual refresh */
+:root{--gold:#e8c15a;--bg:#090909;--panel:#151515;--muted:#aaa;--line:#342a0c;--green:#22c55e}
+body{background:radial-gradient(ellipse at 50% -10%,#241c06 0,#090909 45%);}
+header{background:linear-gradient(120deg,#050505 0%,#100e08 62%,#2b2108 100%);border-bottom:1px solid #6b5315;padding:15px 0 20px}
+.brand{font-size:29px;letter-spacing:1px;color:var(--gold)}
+.tag{font-size:13px;color:#d8c58c}
+.hero{padding:34px 0 18px;max-width:800px}.hero h1{font-size:clamp(29px,5vw,44px);color:#f5e5b5}.hero p{font-size:14px;line-height:2;color:#d2d2d2}
+.search{border:1px solid #9a7926;border-radius:24px;background:#191919;padding:6px 7px 6px 12px}.search input{padding:12px}
+.btn{border-radius:12px}.primary{background:linear-gradient(135deg,#f4d77d,#c99a31);box-shadow:0 4px 15px #d5a63b22}
+.panel{background:linear-gradient(145deg,#181818,#101010);border:1px solid #3a2e0c;box-shadow:0 10px 28px #0005}
+.chip{background:#181818;border-color:#393939}.chip.active{background:var(--gold);border-color:var(--gold)}
+.card{background:#141414;border:1px solid #382d10;box-shadow:0 7px 18px #0005;transition:transform .18s,border-color .18s}.card:hover{transform:translateY(-3px);border-color:#b18a2e}
+.photo{background:radial-gradient(circle,#34280c,#171717);height:190px}.body h3{font-size:16px}.price{color:var(--gold)}
+footer{border-top:1px solid #6b5315;color:#e8c15a}
+.section-title{color:var(--gold);margin:26px 0 12px;font-size:21px}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:11px;margin:14px 0}
+.feature{display:block;text-align:center;text-decoration:none;background:linear-gradient(145deg,#1b1b1b,#101010);border:1px solid #44350f;border-radius:15px;padding:17px 10px;color:#fff;cursor:pointer}
+.feature .ico{font-size:30px;display:block;margin-bottom:7px}.feature b{color:#f0d17b}.feature small{display:block;color:#aaa;margin-top:5px;line-height:1.6}
+.coming{opacity:.8;position:relative}.coming:after{content:'قريباً';display:inline-block;background:#3a2d0b;color:#f3d77f;border:1px solid #8c6e20;border-radius:20px;padding:3px 9px;font-size:10px;margin-top:8px}
+.task-card{background:#151515;border:1px solid #41320d;border-radius:14px;padding:14px}.task-card h3{margin:0 0 8px;color:#f0d17b}
+.notice{background:#201a0b;border:1px solid #6e5519;color:#e9d28f;border-radius:12px;padding:12px;line-height:1.8;font-size:13px}
+@media(max-width:600px){.wrap{padding:0 13px}.hero{padding-top:24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{height:135px}.body{padding:10px}.body h3{font-size:13px}.brand{font-size:25px}nav{gap:6px}nav .btn{padding:9px 10px;font-size:12px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><div><div class="brand">HANI <span>Shopping</span></div><div class="tag">سوق السودان بين يديك — بيع وشراء بثقة</div></div>
+ <nav><button class="btn white" id="authOpen">دخول / حساب جديد</button><button class="btn hidden" id="profileOpen">ملفي الشخصي</button><button class="btn primary hidden" id="adminOpen">لوحة الإدارة</button><button class="btn hidden" id="logout">خروج</button></nav></div>
+ <section class="hero"><h1>سوق السودان <span class="gold">بين يديك</span></h1><p>تسوّق المنتجات والحسابات الرقمية، واعثر على مهام تنجزها مقابل النقد. بيع وشراء بثقة داخل السودان.</p>
+ <div class="search"><input id="search" placeholder="ابحث عن منتج أو مدينة أو وصف..."><button class="btn primary" id="searchBtn">ابحث الآن</button></div></section>
+</div></header>
+<main class="wrap">
+<div class="status" id="status">جاري الاتصال...</div>
+<section id="mainView">
+ <h2 class="section-title">تصفح الأقسام</h2><div class="filters" id="filters"></div>
+ <h2 class="section-title">اكتشف HANI Shopping</h2>
+ <div class="feature-grid">
+  <a class="feature" href="#products"><span class="ico">🛍️</span><b>المنتجات</b><small>جديد ومستعمل من البائعين</small></a>
+  <a class="feature" href="#accountMarket"><span class="ico">🎮</span><b>سوق الحسابات</b><small>بيع وشراء الحسابات المسموح بها</small></a>
+  <a class="feature" href="#tasks"><span class="ico">💼</span><b>إنجاز المهام</b><small>مهام بمقابل نقدي</small></a>
+  <div class="feature coming"><span class="ico">📱</span><b>شحن الرصيد</b><small>سوداني · زين · MTN</small></div>
+  <div class="feature coming"><span class="ico">🏦</span><b>التحويلات والدفع</b><small>بانتظار الاتفاق مع Bravo أو MyCash</small></div>
+  <div class="feature coming"><span class="ico">⚡</span><b>الكهرباء والخدمات</b><small>تُفعّل بعد التكامل الرسمي</small></div>
+ </div>
+ <div class="notice">خدمات شحن الرصيد والتحويلات والدفع معطّلة حالياً، ولن نستقبل عبرها أموالاً أو طلبات حتى إتمام الاتفاق والتكامل مع مزوّد الخدمة.</div>
+ <div class="row"><h2>أحدث الإعلانات</h2><span class="meta" id="count"></span></div><div class="grid" id="products"></div>
+ <section class="panel" id="accountMarket"><h2>🎮 سوق الحسابات — بيع وشراء</h2><p class="meta">تصفح الحسابات المعروضة ضمن قسم «حسابات». يمنع عرض الحسابات المسروقة أو المخترقة أو مشاركة كلمات المرور.</p><button class="btn primary" type="button" id="accountsFilter">عرض حسابات للبيع</button></section>
+ <section class="panel" id="tasks"><h2>💼 إنجاز المهام مقابل النقد</h2><p class="meta">اعرض مهمة واضحة بمقابل محدد، أو تصفح المهام المتاحة. لا تدفع رسوماً مقدماً ولا تشارك كلمات مرور أو رموز تحقق.</p>
+  <div class="notice">قسم المهام في هذه النسخة واجهة مبدئية؛ يلزم ضبط قواعد Firestore ومراجعة آلية اعتماد الإنجاز قبل تشغيل المدفوعات أو ضمانها.</div>
+  <form id="taskForm" class="formgrid" style="margin-top:14px">
+   <div class="field"><label>عنوان المهمة *</label><input name="title" required maxlength="90" placeholder="مثال: تصميم إعلان بسيط"></div>
+   <div class="field"><label>المقابل بالجنيه السوداني *</label><input name="reward" type="number" min="1" required></div>
+   <div class="field full"><label>تفاصيل المهمة *</label><textarea name="description" required maxlength="1200" placeholder="اشرح المطلوب والموعد وطريقة التسليم"></textarea></div>
+   <div class="field"><label>المدينة</label><input name="city" placeholder="اختياري"></div>
+   <div class="field"><label>رقم التواصل</label><input name="phone" placeholder="رقم واتساب"></div>
+   <div class="field full"><button class="btn primary" type="submit" id="taskPublish">نشر المهمة</button></div>
+  </form>
+  <h3 class="gold">المهام المتاحة</h3><div id="taskList" class="grid"><div class="meta">جاري تحميل المهام...</div></div>
+ </section>
+ <section class="panel"><h2>أضف إعلانك مجاناً</h2><p class="meta" id="sellerHint">سجّل الدخول بحساب بائع معتمد لإضافة إعلان.</p>
+ <form id="adForm" class="formgrid hidden">
+  <div class="field"><label>اسم المنتج *</label><input name="title" required maxlength="90"></div>
+  <div class="field"><label>السعر بالجنيه السوداني *</label><input name="price" type="number" min="0" required></div>
+  <div class="field"><label>القسم *</label><select name="category" required id="category"></select></div>
+  <div class="field"><label>الحالة</label><select name="condition"><option value="new">جديد</option><option value="used">مستعمل</option></select></div>
+  <div class="field"><label>المدينة *</label><input name="city" required></div>
+  <div class="field"><label>رقم واتساب *</label><input name="phone" required placeholder="0912345678"></div>
+  <div class="field full"><label>صورة المنتج *</label><input name="photo" type="file" accept="image/jpeg,image/png,image/webp" required></div>
+  <div class="field full"><label>التفاصيل</label><textarea name="description" maxlength="1200"></textarea></div>
+  <div class="field full"><button class="btn primary" id="publish" type="submit">نشر الإعلان</button></div>
+ </form></section>
+</section>
+<section class="panel hidden" id="profileView"><div class="row"><h2>ملفي الشخصي</h2><button class="btn" id="backMain">رجوع</button></div>
+ <p id="profileInfo" class="meta"></p><form id="profileForm" class="formgrid">
+ <div class="field"><label>الاسم</label><input name="name" required></div><div class="field"><label>رقم واتساب</label><input name="phone"></div><div class="field"><label>المدينة</label><input name="city"></div>
+ <div class="field"><label>طلب صلاحية</label><select name="requestedRole"><option value="">بدون طلب</option><option value="seller">بائع</option><option value="middleman">وسيط</option></select></div><div class="field full"><button class="btn primary">حفظ البيانات</button></div></form>
+ <h3>إعلاناتي</h3><div class="grid" id="myProducts"></div></section>
+<section class="panel hidden" id="adminView"><div class="row"><h2>لوحة الإدارة</h2><button class="btn" id="adminBack">رجوع</button></div><p class="meta">طلبات تفعيل البائعين والوسطاء.</p><div id="requests"></div></section>
+</main>
+<footer>© HANI Shopping — سوق السودان بين يديك</footer>
+<div class="modalback" id="authModal"><div class="modal"><div class="row"><h2>حساب HANI Shopping</h2><button class="btn" id="authClose">إغلاق</button></div>
+ <div class="filters"><button class="chip active" id="loginTab">تسجيل الدخول</button><button class="chip" id="signupTab">حساب جديد</button></div>
+ <form id="authForm" class="formgrid"><div class="field full" id="authNameWrap"><label>الاسم</label><input name="name"></div><div class="field full"><label>البريد الإلكتروني</label><input name="email" type="email" required></div><div class="field full"><label>كلمة المرور (6 أحرف على الأقل)</label><input name="password" type="password" minlength="6" required></div><div class="field full hidden" id="authPhoneWrap"><label>رقم واتساب</label><input name="phone"></div><div class="field full"><button class="btn primary">دخول</button></div></form></div></div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+/* بيانات Firebase الحالية التي كانت موجودة في كودك الأصلي */
+const firebaseConfig={
+ apiKey:"AIzaSyAcIy8N_ikoJJnhy6Uw18v3z6eBLYMZxOg",
+ authDomain:"hani-sudan.firebaseapp.com",
+ projectId:"hani-sudan",
+ messagingSenderId:"58060826997",
+ appId:"1:58060826997:web:0afb9a39607e7b0a3e4b3c"
+};
+/* ضع رابط خادم ImageKit بعد نشر مجلد server، مثال https://hani-image-auth.onrender.com */
+const IMAGE_AUTH_ENDPOINT="https://YOUR-IMAGE-AUTH-SERVER.example.com/auth";
+const IMAGEKIT_PUBLIC_KEY="public_YOUR_IMAGEKIT_PUBLIC_KEY";
+const CATEGORIES=["حسابات","ملابس","أحذية","أدوات كهربائية","موبايلات","إلكترونيات","أثاث","سيارات","أخرى"];
+let auth,db,user=null,profile=null,products=[],category="الكل",authMode="login",admin=false,taskItems=[];
+const $=id=>document.getElementById(id);
+function say(t){$("status").textContent=t}
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function waLink(phone,title){let p=String(phone||"").replace(/\D/g,"");if(p.startsWith("0"))p="249"+p.slice(1);else if(!p.startsWith("249"))p="249"+p;return `https://wa.me/${p}?text=${encodeURIComponent("السلام عليكم، مهتم بإعلان: "+title+" من HANI Shopping")}`}
+function setView(id){["mainView","profileView","adminView"].forEach(x=>$(x).classList.toggle("hidden",x!==id))}
+function renderFilters(){$("filters").innerHTML=["الكل",...CATEGORIES].map(c=>`<button class="chip ${c===category?"active":""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");$("category").innerHTML=CATEGORIES.map(c=>`<option>${esc(c)}</option>`).join("")}
+function renderProducts(){
+ const q=$("search").value.trim().toLowerCase(),items=products.filter(p=>(category==="الكل"||p.category===category)&&(`${p.title} ${p.city} ${p.description||""}`).toLowerCase().includes(q));
+ $("count").textContent=items.length+" إعلان";
+ $("products").innerHTML=items.length?items.map(p=>`<article class="card"><div class="photo">${p.imageUrl?`<img src="${esc(p.imageUrl)}" loading="lazy" alt="${esc(p.title)}">`:"🛍️"}</div><div class="body"><h3>${esc(p.title)}</h3><div class="price">${Number(p.price||0).toLocaleString("en-US")} ج.س</div><div class="meta">${esc(p.category)} · ${p.condition==="used"?"مستعمل":"جديد"}<br>📍 ${esc(p.city)}</div><p>${esc(p.description||"")}</p><a class="wa" href="${waLink(p.phone,p.title)}" target="_blank" rel="noopener">تواصل واتساب</a>${user&&user.uid===p.sellerId?`<button class="btn danger" style="width:100%;margin-top:8px" data-delete="${p.id}">حذف إعلاني</button>`:""}</div></article>`).join(""):'<div class="panel">لا توجد إعلانات مطابقة حالياً.</div>';
+ $("myProducts").innerHTML=products.filter(p=>user&&p.sellerId===user.uid).map(p=>`<div class="card"><div class="body"><b>${esc(p.title)}</b><div class="price">${Number(p.price).toLocaleString("en-US")} ج.س</div></div></div>`).join("")||"<p>لا توجد إعلانات.</p>";
+}
+function updateUI(){
+ const signed=!!user;$("authOpen").classList.toggle("hidden",signed);$("logout").classList.toggle("hidden",!signed);$("profileOpen").classList.toggle("hidden",!signed);$("adminOpen").classList.toggle("hidden",!admin);
+ const canSell=!!(profile&&(profile.role==="seller"||(profile.role==="middleman"&&profile.status==="approved")));
+ $("adForm").classList.toggle("hidden",!canSell);$("sellerHint").textContent=canSell?"يمكنك نشر إعلانك الآن.":"للنشر، اطلب تفعيل حساب بائع أو وسيط من ملفك الشخصي.";
+}
+function loadProducts(){db.collection("products").where("status","==","active").onSnapshot(s=>{products=s.docs.map(d=>({id:d.id,...d.data()}));renderProducts();say("الموقع متصل — "+products.length+" إعلان");},e=>say("تعذر تحميل الإعلانات: "+e.message))}
+async function refreshUser(){
+ if(!user){profile=null;admin=false;updateUI();return}
+ const d=await db.collection("users").doc(user.uid).get();profile=d.exists?d.data():{};
+ const token=await user.getIdTokenResult(true);admin=token.claims.admin===true;updateUI();
+}
+function openAuth(){$("authModal").classList.add("show")}function closeAuth(){$("authModal").classList.remove("show")}
+function setAuthMode(m){authMode=m;$("loginTab").classList.toggle("active",m==="login");$("signupTab").classList.toggle("active",m==="signup");$("authNameWrap").classList.toggle("hidden",m!=="signup");$("authPhoneWrap").classList.toggle("hidden",m!=="signup");$("authForm").querySelector("button").textContent=m==="signup"?"إنشاء الحساب":"دخول"}
+async function authSubmit(e){
+ e.preventDefault();const f=new FormData(e.target),email=f.get("email"),password=f.get("password");
+ try{if(authMode==="signup"){const c=await auth.createUserWithEmailAndPassword(email,password);await db.collection("users").doc(c.user.uid).set({name:f.get("name")||"",email,phone:f.get("phone")||"",city:"",role:"buyer",status:"active",requestedRole:"",createdAt:firebase.firestore.FieldValue.serverTimestamp()})}else await auth.signInWithEmailAndPassword(email,password);closeAuth();e.target.reset()}
+ catch(err){alert(err.message)}
+}
+async function getImageKitAuth(){
+ const r=await fetch(IMAGE_AUTH_ENDPOINT,{method:"GET",headers:{"Accept":"application/json"}});
+ if(!r.ok)throw new Error("تعذر الحصول على تصريح رفع الصورة");
+ return r.json();
+}
+async function uploadImage(file){
+ if(!IMAGEKIT_PUBLIC_KEY.startsWith("public_")||IMAGE_AUTH_ENDPOINT.includes("YOUR-"))throw new Error("أكمل إعدادات ImageKit في أعلى ملف index.html أولاً.");
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type))throw new Error("الصيغ المسموحة: JPG وPNG وWEBP");
+ if(file.size>5*1024*1024)throw new Error("حجم الصورة الأقصى 5 ميجابايت");
+ const signed=await getImageKitAuth(),body=new FormData();
+ body.append("file",file);body.append("fileName",`${Date.now()}_${file.name}`);body.append("publicKey",IMAGEKIT_PUBLIC_KEY);
+ body.append("token",signed.token);body.append("expire",String(signed.expire));body.append("signature",signed.signature);
+ body.append("folder","/hani-shopping/products");body.append("useUniqueFileName","true");
+ const r=await fetch("https://upload.imagekit.io/api/v1/files/upload",{method:"POST",body});
+ const data=await r.json();if(!r.ok)throw new Error(data.message||"فشل رفع الصورة");return data.url;
+}
+async function publish(e){
+ e.preventDefault();if(!user||!profile)return alert("سجّل الدخول أولاً");
+ if(!(profile.role==="seller"||(profile.role==="middleman"&&profile.status==="approved")))return alert("حسابك لا يملك صلاحية النشر بعد.");
+ const f=e.target,fd=new FormData(f),file=fd.get("photo"),btn=$("publish");btn.disabled=true;
+ try{
+  btn.textContent="جاري رفع الصورة...";
+  const imageUrl=await uploadImage(file);
+  btn.textContent="جاري حفظ الإعلان...";
+  await db.collection("products").add({title:fd.get("title"),price:Number(fd.get("price")),category:fd.get("category"),condition:fd.get("condition"),city:fd.get("city"),phone:fd.get("phone"),description:fd.get("description")||"",imageUrl,sellerId:user.uid,sellerName:profile.name||user.email,status:"active",createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+  f.reset();alert("تم نشر الإعلان بنجاح.");
+ }catch(err){alert("لم يتم النشر: "+err.message)}finally{btn.disabled=false;btn.textContent="نشر الإعلان"}
+}
+async function deleteAd(id){if(!confirm("هل تريد حذف الإعلان؟"))return;try{await db.collection("products").doc(id).delete()}catch(e){alert(e.message)}}
+async function saveProfile(e){e.preventDefault();const f=new FormData(e.target);try{await db.collection("users").doc(user.uid).update({name:f.get("name"),phone:f.get("phone"),city:f.get("city"),requestedRole:f.get("requestedRole")||""});await refreshUser();alert("تم حفظ البيانات. طلب الصلاحية ينتظر موافقة الإدارة.")}catch(err){alert(err.message)}}
+async function openProfile(){setView("profileView");const f=$("profileForm");f.elements.name.value=profile?.name||"";f.elements.phone.value=profile?.phone||"";f.elements.city.value=profile?.city||"";f.elements.requestedRole.value=profile?.requestedRole||"";$("profileInfo").textContent=`البريد: ${user.email} — الدور: ${profile?.role||"buyer"} — الحالة: ${profile?.status||"active"}`}
+async function openAdmin(){
+ if(!admin)return alert("غير مصرح");
+ setView("adminView");const snap=await db.collection("users").where("requestedRole","in",["seller","middleman"]).get();
+ $("requests").innerHTML=snap.empty?"لا توجد طلبات حالياً.":snap.docs.map(d=>{const u=d.data();return `<div class="panel"><b>${esc(u.name||u.email)}</b><p class="meta">${esc(u.email)} · طلب: ${esc(u.requestedRole)}</p><button class="btn primary" data-approve="${d.id}">موافقة</button></div>`}).join("");
+}
+async function approve(uid){if(!admin)return;try{const ref=db.collection("users").doc(uid),d=await ref.get(),v=d.data();await ref.update({role:v.requestedRole,status:v.requestedRole==="middleman"?"approved":"active",requestedRole:""});openAdmin()}catch(e){alert(e.message)}}
+function renderTasks(){
+ const host=$("taskList");
+ host.innerHTML=taskItems.length?taskItems.map(t=>`<article class="task-card"><h3>${esc(t.title)}</h3><div class="price">${Number(t.reward||0).toLocaleString("en-US")} ج.س</div><p class="meta">${esc(t.description||"")}</p><p class="meta">📍 ${esc(t.city||"غير محدد")}</p>${t.phone?`<a class="wa" target="_blank" rel="noopener" href="${waLink(t.phone,t.title)}">تواصل بخصوص المهمة</a>`:""}</article>`).join(""):'<p class="meta">لا توجد مهام منشورة حالياً.</p>';
+}
+function loadTasks(){db.collection("tasks").where("status","==","active").onSnapshot(s=>{taskItems=s.docs.map(d=>({id:d.id,...d.data()}));renderTasks()},e=>{$("taskList").innerHTML='<p class="meta">تعذر تحميل المهام. تأكد من إعداد قواعد قاعدة البيانات.</p>';});}
+async function publishTask(e){
+ e.preventDefault();if(!user)return alert("سجّل الدخول أولاً لنشر مهمة.");
+ const f=e.target,fd=new FormData(f),btn=$("taskPublish");btn.disabled=true;btn.textContent="جاري النشر...";
+ try{await db.collection("tasks").add({title:String(fd.get("title")).trim(),reward:Number(fd.get("reward")),description:String(fd.get("description")).trim(),city:String(fd.get("city")||""),phone:String(fd.get("phone")||profile?.phone||""),ownerId:user.uid,status:"active",createdAt:firebase.firestore.FieldValue.serverTimestamp()});f.reset();alert("تم إرسال المهمة. تأكد من قواعد Firestore قبل إتاحة النشر للعامة.")}
+ catch(err){alert("تعذر نشر المهمة: "+err.message)}finally{btn.disabled=false;btn.textContent="نشر المهمة"}
+}
+async function init(){
+ try{firebase.initializeApp(firebaseConfig);auth=firebase.auth();db=firebase.firestore();renderFilters();setAuthMode("login");loadProducts();loadTasks();auth.onAuthStateChanged(async u=>{user=u;try{await refreshUser()}catch(e){say("تعذر قراءة ملف الحساب: "+e.message)}})}
+ catch(e){say("تعذر الاتصال بـ Firebase: "+e.message)}
+}
+$("filters").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(b){category=b.dataset.cat;renderFilters();renderProducts()}});
+$("products").addEventListener("click",e=>{const b=e.target.closest("[data-delete]");if(b)deleteAd(b.dataset.delete)});
+$("requests").addEventListener("click",e=>{const b=e.target.closest("[data-approve]");if(b)approve(b.dataset.approve)});
+$("taskForm").onsubmit=publishTask;
+$("accountsFilter").onclick=()=>{category="حسابات";renderFilters();renderProducts();document.getElementById("products").scrollIntoView({behavior:"smooth",block:"start"})};
+$("searchBtn").onclick=renderProducts;$("search").oninput=renderProducts;$("authOpen").onclick=openAuth;$("authClose").onclick=closeAuth;
+$("loginTab").onclick=()=>setAuthMode("login");$("signupTab").onclick=()=>setAuthMode("signup");$("authForm").onsubmit=authSubmit;
+$("logout").onclick=()=>auth.signOut();$("profileOpen").onclick=openProfile;$("backMain").onclick=()=>setView("mainView");$("adminBack").onclick=()=>setView("mainView");$("adminOpen").onclick=openAdmin;
+$("profileForm").onsubmit=saveProfile;$("adForm").onsubmit=publish;init();
+</script>
+</body></html>
